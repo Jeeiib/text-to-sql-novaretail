@@ -1,0 +1,19 @@
+{
+  "name": "novaretail-text-to-sql",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Assistant Text-to-SQL Node.js sur les datamarts Databricks NovaRetail",
+  "scripts": {
+    "schema": "node scripts/fetch-schema.js",
+    "chat": "node src/chat/cli.js",
+    "serve": "node src/chat/server.js",
+    "test": "node tests/e2e.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@databricks/sql": "^1.16.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
